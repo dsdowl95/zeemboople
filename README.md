@@ -1,6 +1,6 @@
 # zeemboople
 
-Downloads for Zeemboople, a strange little 3D game by Dowling Development.
+Downloads for Zeemboople™, a strange little 3D game by Dowling Development.
 
 there is a town.
 there is a button.
@@ -10,10 +10,13 @@ Get it from **https://zeemboople.com**.
 
 | Platform | File | Size | SHA-256 |
 |---|---|---|---|
-| Windows 10/11, 64-bit | `Zeemboople-Setup-1.11.0.exe` | 15.7 MB | `37f3ae1c3c570e0ecdd1b492fb8d39fe320fe629a47dbbeed5774ad5c38e4a62` |
-| macOS 12+ | `Zeemboople-1.11.0-mac.zip` | 130 MB | `77b1e3753118944e4afc891fbc7d949e16e537bf39dd5a3a208d50c2b9c8037c` |
+| Windows 10/11, 64-bit (installer) | `Zeemboople-Setup-1.14.0.exe` | 114 MB | `4bf65ccd7a9cbd18807c08e174dfac4f68159c3046b524153702fa6c95d74e3b` |
+| Windows 10/11, 64-bit (portable) | `Zeemboople-1.14.0-windows-portable.zip` | 152 MB | `d74afab41a7694edb23b4c840cf31b7f459f2a585729028b234fb045063e333e` |
+| macOS 12+ | `Zeemboople-1.14.0-mac.zip` | 131 MB | `5acafcb3a9c1ccb195a5e298c500736fbd2f1bc454d7033b7172daeabc722e6b` |
 
-**Windows:** the installer puts Zeemboople in your user folder, with Start menu and desktop shortcuts, and needs no admin rights. It isn't code-signed yet, so Windows may show "Windows protected your PC". Click More info, then Run anyway.
+**Windows installer:** installs to your user folder with Start menu and desktop shortcuts, no admin rights. It isn't code-signed yet, so Windows may show "Windows protected your PC": click More info, then Run anyway.
+
+**Windows portable:** unzip anywhere and run `Zeemboople\Zeemboople.exe`. Nothing is installed.
 
 **Mac:** unzip, drag Zeemboople.app into Applications, then run this once in Terminal:
 
