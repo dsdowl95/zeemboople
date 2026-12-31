@@ -10,9 +10,9 @@ Get it from **https://zeemboople.com**.
 
 | Platform | File | Size | SHA-256 |
 |---|---|---|---|
-| Windows 10/11, 64-bit (installer) | `Zeemboople-Setup-1.14.0.exe` | 114 MB | `4bf65ccd7a9cbd18807c08e174dfac4f68159c3046b524153702fa6c95d74e3b` |
-| Windows 10/11, 64-bit (portable) | `Zeemboople-1.14.0-windows-portable.zip` | 152 MB | `d74afab41a7694edb23b4c840cf31b7f459f2a585729028b234fb045063e333e` |
-| macOS 12+ | `Zeemboople-1.14.0-mac.zip` | 131 MB | `5acafcb3a9c1ccb195a5e298c500736fbd2f1bc454d7033b7172daeabc722e6b` |
+| Windows 10/11, 64-bit (installer) | `Zeemboople-Setup-1.17.0.exe` | 114 MB | `620ec84691ada6adfca054488c20a2379c0d097990b300278d08bb1da7853b04` |
+| Windows 10/11, 64-bit (portable) | `Zeemboople-1.17.0-windows-portable.zip` | 152 MB | `9777c63cd7bd764d56fcee0769da68c65eebe1e1721199deb76fe4057076a4d9` |
+| macOS 12+ | `Zeemboople-1.17.0-mac.zip` | 131 MB | `c02c004102086dd59489415b0f798680c3dc258ef41c856af97e1016484ac4e7` |
 
 **Windows installer:** installs to your user folder with Start menu and desktop shortcuts, no admin rights. It isn't code-signed yet, so Windows may show "Windows protected your PC": click More info, then Run anyway.
 
