@@ -3,16 +3,15 @@
 Downloads for Zeemboople™, a strange little 3D game by Dowling Development.
 
 there is a town.
-there is a button.
 zeemboople above all.
 
 Get it from **https://zeemboople.com**.
 
 | Platform | File | Size | SHA-256 |
 |---|---|---|---|
-| Windows 10/11, 64-bit (installer) | `Zeemboople-Setup-1.17.0.exe` | 114 MB | `620ec84691ada6adfca054488c20a2379c0d097990b300278d08bb1da7853b04` |
-| Windows 10/11, 64-bit (portable) | `Zeemboople-1.17.0-windows-portable.zip` | 152 MB | `9777c63cd7bd764d56fcee0769da68c65eebe1e1721199deb76fe4057076a4d9` |
-| macOS 12+ | `Zeemboople-1.17.0-mac.zip` | 131 MB | `c02c004102086dd59489415b0f798680c3dc258ef41c856af97e1016484ac4e7` |
+| Windows 10/11, 64-bit (installer) | `Zeemboople-Setup-1.17.1.exe` | 114 MB | `abfb008459695c2a46fc7a8f7a9ad4a5ba3eafa0eb1277f52ea8e887ea0d2bc3` |
+| Windows 10/11, 64-bit (portable) | `Zeemboople-1.17.1-windows-portable.zip` | 152 MB | `4ef9ba28d9ed3fe2270e5d238a6b6ee7d83d2be3026a30013e266c3b461e0cdb` |
+| macOS 12+ | `Zeemboople-1.17.1-mac.zip` | 131 MB | `912cb8f02f3b9ffa92a45d6aab47f0deafe6545a9c4729cd9c2f449af26c73a1` |
 
 **Windows installer:** installs to your user folder with Start menu and desktop shortcuts, no admin rights. It isn't code-signed yet, so Windows may show "Windows protected your PC": click More info, then Run anyway.
 
